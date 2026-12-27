@@ -4,7 +4,7 @@ A bio-reactive breathing companion for the desktop. FocusBreath uses a webcam an
 
 Built for the **Presage SmartSpectra SDK Challenge: Round Two**, category *Best Accessibility or Wellbeing Use*.
 
-> **Wellbeing support only.** FocusBreath is not a medical device and does not diagnose, treat, or monitor any condition. SmartSpectra metrics have not been cleared by the FDA. Do not use the readings for medical decisions.
+> **Wellbeing support only.** FocusBreath is not a medical device and does not diagnose, treat, or monitor any condition. FocusBreath has not been cleared or approved by the FDA. Do not use the readings for medical decisions.
 
 ## How it works
 
